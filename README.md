@@ -1,3 +1,10 @@
+> ⚠️ **Archived (Dec 2026) — the problem this solved went away.**
+>
+> When this server launched, coding assistants could not see inside your codebase except
+> through tools you wired up for them. Today's coding harnesses (Claude Code, Codex, pi,
+> Cursor) navigate code natively — grep, read, run — so a dedicated Rails MCP server has
+> little left to add. This repo is read-only and kept for history and for anyone still on
+> older setups. Thanks to everyone who starred, forked and filed issues.
 # Rails MCP Server
 
 A Ruby implementation of a Model Context Protocol (MCP) server for Rails projects. This server allows LLMs (Large Language Models) to interact with Rails projects through the Model Context Protocol, providing capabilities for code analysis, exploration, and development assistance.
